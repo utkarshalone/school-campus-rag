@@ -1,0 +1,11 @@
+Grade_Level,Term,Tuition_Fee_INR,Lab_Library_Fee_INR,Total_Payable_INR,Due_Date,Late_Fee_Penalty_INR
+Primary (Grades 1-5),Term 1,28000,3500,31500,15th June 2024,500 after 10 days
+Primary (Grades 1-5),Term 2,28000,3500,31500,15th October 2024,500 after 10 days
+Middle School (Grades 6-8),Term 1,35000,5000,40000,15th June 2024,750 after 10 days
+Middle School (Grades 6-8),Term 2,35000,5000,40000,15th October 2024,750 after 10 days
+High School (Grades 9-10),Term 1,44000,7500,51500,15th June 2024,1000 after 10 days
+High School (Grades 9-10),Term 2,44000,7500,51500,15th October 2024,1000 after 10 days
+Senior High (Grades 11-12 Science),Term 1,52000,12000,64000,15th June 2024,1500 after 10 days
+Senior High (Grades 11-12 Science),Term 2,52000,12000,64000,15th October 2024,1500 after 10 days
+Senior High (Grades 11-12 Commerce),Term 1,48000,6000,54000,15th June 2024,1500 after 10 days
+Senior High (Grades 11-12 Commerce),Term 2,48000,6000,54000,15th October 2024,1500 after 10 days
